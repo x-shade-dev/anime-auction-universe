@@ -9,6 +9,4 @@ Fan art belongs to its artists and is used with credit. To have a picture credit
 
 ## Music
 
-- `music/<artist>/<title>.mp3`: background music for the game's shuffle player. All tracks are owned by the game's owner.
-- `music/covers/<artist>.webp`: album covers shown in the player.
-- `music.json`: the track list (title, artist, file, cover).
+The background music moved to the game itself on 2026-11-22 (this repo had grown past jsDelivr's 50 MB limit). It is no longer kept here.
