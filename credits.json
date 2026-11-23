@@ -263,6 +263,37 @@
   "height": 270,
   "original": "Zenon Zogratis - Devil Heart - Black Clover - Official Manga Art.jpg"
  },
+ "0059": {
+  "file": "cards/0059_meruem-post-rose.webp",
+  "character": "Meruem",
+  "form": "Post Rose",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "Meruem - Post Rose - HxH - Official Art.jpg"
+ },
+ "0060": {
+  "file": "cards/0060_gon-freecss-adult.webp",
+  "character": "Gon Freecss",
+  "form": "Adult",
+  "official": true,
+  "source": "Official Art",
+  "width": 638,
+  "height": 479,
+  "original": "Gon Freecss - Adult - HxH - Official Art.jpeg"
+ },
+ "0061": {
+  "file": "cards/0061_isaac-netero-100-type.webp",
+  "character": "Isaac Netero",
+  "form": "100 Type",
+  "official": false,
+  "source": "uncredited",
+  "artist": null,
+  "width": 1600,
+  "height": 1200,
+  "original": "Isaac Netero - 100 Type - HxH - ArtStation.jpg"
+ },
  "0070": {
   "file": "cards/0070_kafka-hibino-kaiju-no-8.webp",
   "character": "Kafka Hibino",
@@ -322,6 +353,57 @@
   "width": 1237,
   "height": 928,
   "original": "Izuku Midoriya - Final War - My Hero Academia - Official Art.jpg"
+ },
+ "0090": {
+  "file": "cards/0090_all-for-one-prime.webp",
+  "character": "All For One",
+  "form": "Prime",
+  "official": true,
+  "source": "Official Art",
+  "width": 495,
+  "height": 371,
+  "original": "All for One - Prime - MHA - Official Art.jpg"
+ },
+ "0091": {
+  "file": "cards/0091_all-might-pre-injury.webp",
+  "character": "All Might",
+  "form": "Pre Injury",
+  "official": true,
+  "source": "Official Art",
+  "width": 850,
+  "height": 638,
+  "original": "All Might - Pre Injury - MHA - Official Art.jpg"
+ },
+ "0098": {
+  "file": "cards/0098_yoriichi-tsugikuni-peak.webp",
+  "character": "Yoriichi Tsugikuni",
+  "form": "Peak",
+  "official": false,
+  "source": "Daniel Maia",
+  "artist": "Daniel Maia",
+  "width": 619,
+  "height": 464,
+  "original": "Yoriichi Tsugikuni - Peak - Demon Slayer - Daniel Maia.jpg"
+ },
+ "0099": {
+  "file": "cards/0099_muzan-kibutsuji-unweakened-peak.webp",
+  "character": "Muzan Kibutsuji",
+  "form": "Unweakened Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1140,
+  "height": 855,
+  "original": "Muzan Kibutsuji - Unweakened Peak - Demon Slayer - Official Art.jpg"
+ },
+ "0100": {
+  "file": "cards/0100_kokushibo-upper-one.webp",
+  "character": "Kokushibo",
+  "form": "Upper One",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "Kokushibo - Upper One - Demon Slayer - Official Art.png"
  },
  "0108": {
   "file": "cards/0108_darkness-devil-peak.webp",
@@ -506,6 +588,16 @@
   "height": 720,
   "original": "Father - god Absorbed - Full Metal Alchemist - Official Art.jpg"
  },
+ "0219": {
+  "file": "cards/0219_van-hohenheim-peak.webp",
+  "character": "Van Hohenheim",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 491,
+  "height": 368,
+  "original": "Van Hohenheim - Peak - Full Metal - Official Art.jpg"
+ },
  "0236": {
   "file": "cards/0236_armin-arlert-colossal-titan.webp",
   "character": "Armin Arlert",
@@ -525,6 +617,46 @@
   "width": 1080,
   "height": 810,
   "original": "Bertholdt Hoover - Colossal Titan - Attack on Titan - Official Art.jpg"
+ },
+ "0249": {
+  "file": "cards/0249_rudo-3r.webp",
+  "character": "Rudo",
+  "form": "3R",
+  "official": true,
+  "source": "Official Art",
+  "width": 512,
+  "height": 384,
+  "original": "Rudo - 3R - Gachiakuta - Official Art.jpg"
+ },
+ "0251": {
+  "file": "cards/0251_zodyl-latest.webp",
+  "character": "Zodyl",
+  "form": "Latest",
+  "official": true,
+  "source": "Official Art",
+  "width": 736,
+  "height": 552,
+  "original": "Zodyl - Latest - Gachiakuta - Official Art.jpg"
+ },
+ "0261": {
+  "file": "cards/0261_viza-organon.webp",
+  "character": "Viza",
+  "form": "Organon",
+  "official": true,
+  "source": "Official Art",
+  "width": 560,
+  "height": 420,
+  "original": "Viza - Organon - World Trigger - Official Art.jpg"
+ },
+ "0262": {
+  "file": "cards/0262_yuichi-jin-fujin.webp",
+  "character": "Yuichi Jin",
+  "form": "Fujin",
+  "official": true,
+  "source": "Official Art",
+  "width": 800,
+  "height": 480,
+  "original": "Yuichi Jin - Fujin - World Trigger - Official Art.png"
  },
  "0277": {
   "file": "cards/0277_lucifer-peak.webp",
@@ -547,6 +679,26 @@
   "height": 675,
   "original": "Rin Okumura - Awakened Demon Heart - Blue Exorcist - Grinu.png"
  },
+ "0290": {
+  "file": "cards/0290_rien-peak.webp",
+  "character": "Rien",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "Rien - Peak - Hells Paradise - Official Art.jpg"
+ },
+ "0304": {
+  "file": "cards/0304_yato-sekki.webp",
+  "character": "Yato",
+  "form": "Sekki",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "Yato - Sekki - Noragami - Official Art.jpg"
+ },
  "0315": {
   "file": "cards/0315_clear-note-final-form.webp",
   "character": "Clear Note",
@@ -567,6 +719,26 @@
   "height": 535,
   "original": "Zatch Bell - Final Baou - Zatch Bell - Official Art.jpg"
  },
+ "0330": {
+  "file": "cards/0330_ken-kaneki-dragon.webp",
+  "character": "Ken Kaneki",
+  "form": "Dragon",
+  "official": true,
+  "source": "Official Art",
+  "width": 565,
+  "height": 424,
+  "original": "Ken Kaneki - Dragon - Tokyo Ghoul - Official Art.jpg"
+ },
+ "0333": {
+  "file": "cards/0333_kishou-arima-peak.webp",
+  "character": "Kishou Arima",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 302,
+  "height": 226,
+  "original": "Kishou Arima - Peak - Tokyo Ghoul - Official Art.jpg"
+ },
  "0345": {
   "file": "cards/0345_sesshomaru-bakusaiga.webp",
   "character": "Sesshomaru",
@@ -576,6 +748,16 @@
   "width": 737,
   "height": 553,
   "original": "Sesshomaru - Bakusaiga - Inuyasha - Official Art.jpg"
+ },
+ "0349": {
+  "file": "cards/0349_toga-peak.webp",
+  "character": "Toga",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 899,
+  "height": 674,
+  "original": "Toga - Peak - Inuyasha - Official Art.jpg"
  },
  "0360": {
   "file": "cards/0360_rimuru-tempest-demon-lord-ciel.webp",
@@ -668,14 +850,46 @@
   "original": "Chloe Aubert - Chronoa - Slime - Official Art.jpg"
  },
  "0380": {
-  "file": "cards/0380_ainz-ooal-gown-level-100.webp",
+  "file": "cards/0380_ainz-ooal-gown-level-100-world-item.webp",
   "character": "Ainz Ooal Gown",
-  "form": "Level 100",
+  "form": "Level 100 World Item",
   "official": true,
   "source": "Official Art",
-  "width": 736,
-  "height": 1308,
-  "original": "Ainz Ooal Gown - Level 100 - Overlord - Official Art.jpg"
+  "width": 1600,
+  "height": 1200,
+  "original": "Ainz Ooal Gown - Level 100 World Item - Overloard - Official Art.jpg"
+ },
+ "0395": {
+  "file": "cards/0395_satella-witch-of-envy.webp",
+  "character": "Satella",
+  "form": "Witch of Envy",
+  "official": false,
+  "source": "Arimasu01",
+  "artist": "Arimasu01",
+  "width": 1280,
+  "height": 960,
+  "original": "Satella - Witch of Envy - ReZero - Arimasu01.jpg"
+ },
+ "0411": {
+  "file": "cards/0411_kirito-night-sky-sword.webp",
+  "character": "Kirito",
+  "form": "Night Sky Sword",
+  "official": false,
+  "source": "uncredited",
+  "artist": null,
+  "width": 1440,
+  "height": 1080,
+  "original": "Kirito - Night Sky Sword - Sword Art Online - Wallpaper Abyss.jpg"
+ },
+ "0412": {
+  "file": "cards/0412_quinella-highest-authority.webp",
+  "character": "Administrator / Quinella",
+  "form": "Highest Authority",
+  "official": true,
+  "source": "Official Art",
+  "width": 900,
+  "height": 675,
+  "original": "Quinella - Highest Authority - Sword Art Online - Official Art.jpg"
  },
  "0426": {
   "file": "cards/0426_fitoria-filolial-queen.webp",
@@ -686,6 +900,36 @@
   "width": 519,
   "height": 389,
   "original": "Fitoria - Filolial Queen - Shield Hero - Official Art.jpg"
+ },
+ "0441": {
+  "file": "cards/0441_rose-rescue-squad-captain.webp",
+  "character": "Rose",
+  "form": "Rescue Squad Captain",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "Rose - Rescue Squad Captain - Wrong Way to Use Healing Magic - Official Art.jpeg"
+ },
+ "0452": {
+  "file": "cards/0452_serie-peak.webp",
+  "character": "Serie",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 554,
+  "height": 416,
+  "original": "Serie - Peak - Frieren - Official Art.jpg"
+ },
+ "0468": {
+  "file": "cards/0468_void-god-hand.webp",
+  "character": "Void",
+  "form": "God Hand",
+  "official": true,
+  "source": "Official Art",
+  "width": 360,
+  "height": 270,
+  "original": "Void - God Hand - Berserk - Official Art.jpg"
  },
  "0483": {
   "file": "cards/0483_innocent-zero-final-time-magic.webp",
@@ -738,6 +982,16 @@
   "height": 255,
   "original": "Satan 666 - Peak - god of High School - Official Art.jpg"
  },
+ "0513": {
+  "file": "cards/0513_shigeo-kageyama-question.webp",
+  "character": "Shigeo Kageyama",
+  "form": "Question",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "Shigeo Kageyama - Question - Mob Psycho - Official Art.jpg"
+ },
  "0526": {
   "file": "cards/0526_saitama-latest-demonstrated.webp",
   "character": "Saitama",
@@ -769,6 +1023,27 @@
   "width": 788,
   "height": 591,
   "original": "Boros - Meteoric Burst - One Punch Man - Realy-Q.png"
+ },
+ "0551": {
+  "file": "cards/0551_setsuna-seiei-els-qant.webp",
+  "character": "Setsuna F. Seiei",
+  "form": "ELS Qant",
+  "official": true,
+  "source": "Official Art",
+  "width": 697,
+  "height": 523,
+  "original": "Setsuna Seiei - ELS Qant - Gundam - Official Art.jpg"
+ },
+ "0563": {
+  "file": "cards/0563_suzaku-kururugi-lancelot-albion.webp",
+  "character": "Suzaku Kururugi",
+  "form": "Lancelot Albion",
+  "official": false,
+  "source": "uncredited",
+  "artist": null,
+  "width": 419,
+  "height": 314,
+  "original": "Suzaku Kururugi - Lancelot Albion - Code Geass - Unknown.jpg"
  },
  "0577": {
   "file": "cards/0577_simon-super-tengen-toppa-gurren-lagann.webp",
@@ -813,6 +1088,46 @@
   "height": 768,
   "original": "Shinji Ikari - EVA 0 Awakened - Evangelion - ArtStation.jpg"
  },
+ "0622": {
+  "file": "cards/0622_spike-spiegel-peak.webp",
+  "character": "Spike Spiegel",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 447,
+  "height": 335,
+  "original": "Spike Spiegel - Peak - Cowboy Bebop - Official Art.jpg"
+ },
+ "0632": {
+  "file": "cards/0632_tsukasa-shishio-prime.webp",
+  "character": "Tsukasa Shishio",
+  "form": "Prime",
+  "official": true,
+  "source": "Official Art",
+  "width": 522,
+  "height": 392,
+  "original": "Tsukasa Shishio - Prime - Dr Stone - Official Art.jpg"
+ },
+ "0663": {
+  "file": "cards/0663_thors-prime.webp",
+  "character": "Thors",
+  "form": "Prime",
+  "official": true,
+  "source": "Official Art",
+  "width": 736,
+  "height": 552,
+  "original": "Thors - Prime - Vinland Saga - Official Art.jpg"
+ },
+ "0676": {
+  "file": "cards/0676_utsuro-peak-immortality.webp",
+  "character": "Utsuro",
+  "form": "Peak Immortality",
+  "official": true,
+  "source": "Official Art",
+  "width": 449,
+  "height": 337,
+  "original": "Utsuro - Peak Immortality - Gintama - Official Art.jpg"
+ },
  "0701": {
   "file": "cards/0701_sparda-legendary-prime.webp",
   "character": "Sparda",
@@ -822,6 +1137,16 @@
   "width": 1440,
   "height": 1080,
   "original": "Sparda - Legendary Prime - Devil May Cry - Official Game Art.jpg"
+ },
+ "0715": {
+  "file": "cards/0715_elizabeth-3-attendant.webp",
+  "character": "Elizabeth",
+  "form": "3 Attendant",
+  "official": true,
+  "source": "Official Art",
+  "width": 1200,
+  "height": 900,
+  "original": "Elizabeth - 3 Attendant - Persona - Official Art.jpg"
  },
  "0734": {
   "file": "cards/0734_gilgamesh-stay-night-archer.webp",
@@ -1247,6 +1572,16 @@
   "width": 960,
   "height": 720,
   "original": "Toppo - God of Destruction - Dragon Ball - Official Anime Art.jpg"
+ },
+ "HP-001": {
+  "file": "cards/HP-001_shugen-asaemon-second-expedition.webp",
+  "character": "Shugen Yamada Asaemon",
+  "form": "Second Expedition",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "Shugen Asaemon - Second Expedition - Hells Paradise - Official Art.jpg"
  },
  "JJK-002": {
   "file": "cards/JJK-002_satoru-gojo-hidden-inventory.webp",
