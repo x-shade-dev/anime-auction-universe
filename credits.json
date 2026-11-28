@@ -2797,5 +2797,25 @@
   "width": 194,
   "height": 146,
   "original": "replace - zenitsu agatsuma infinity castle - official art.jpg"
+ },
+ "TNS-005": {
+  "file": "cards/TNS-005_geld-orc-king-orc-king-tempest-guardian-peak.webp",
+  "character": "Geld (Orc King)",
+  "form": "Orc King / Tempest guardian peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 310,
+  "height": 233,
+  "original": "TNS005 - official art.jpg"
+ },
+ "TNS-025": {
+  "file": "cards/TNS-025_orc-disaster-geld-orc-disaster-orc-lord-peak.webp",
+  "character": "Orc Disaster Geld",
+  "form": "Orc Disaster / Orc Lord peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 960,
+  "height": 720,
+  "original": "TNS025 - official art.jpg"
  }
 }
