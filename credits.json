@@ -2516,5 +2516,286 @@
   "width": 639,
   "height": 479,
   "original": "replacement - naruto six paths sage mode - official art.jpg"
+ },
+ "0036": {
+  "file": "cards/0036_rukia-kuchiki-bankai.webp",
+  "character": "Rukia Kuchiki",
+  "form": "Bankai",
+  "official": true,
+  "source": "Official Art",
+  "width": 957,
+  "height": 718,
+  "original": "0036 - official art.jpg"
+ },
+ "0042": {
+  "file": "cards/0042_maki-zenin-awakened.webp",
+  "character": "Maki Zenin",
+  "form": "Awakened",
+  "official": true,
+  "source": "Official Art",
+  "width": 360,
+  "height": 270,
+  "original": "0042 - official art.jpg"
+ },
+ "0095": {
+  "file": "cards/0095_shoto-todoroki-final-war.webp",
+  "character": "Shoto Todoroki",
+  "form": "Final War",
+  "official": true,
+  "source": "Official Art",
+  "width": 240,
+  "height": 180,
+  "original": "0095 - official art.jpg"
+ },
+ "0170": {
+  "file": "cards/0170_king-full-wings.webp",
+  "character": "King",
+  "form": "Full Wings",
+  "official": true,
+  "source": "Official Art",
+  "width": 706,
+  "height": 530,
+  "original": "0170 - official art.jpg"
+ },
+ "0200": {
+  "file": "cards/0200_joseph-joestar-part-2.webp",
+  "character": "Joseph Joestar",
+  "form": "Part 2",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "0200 - official art.jpg"
+ },
+ "AOT-026": {
+  "file": "cards/AOT-026_eren-yeager-attack-war-hammer.webp",
+  "character": "Eren Yeager",
+  "form": "Attack + War Hammer",
+  "official": true,
+  "source": "Official Art",
+  "width": 1080,
+  "height": 810,
+  "original": "AOT026 - official art.jpg"
+ },
+ "BC-021": {
+  "file": "cards/BC-021_yuno-grinberryall-spirit-dive-early.webp",
+  "character": "Yuno Grinberryall",
+  "form": "Spirit Dive (Early)",
+  "official": true,
+  "source": "Official Art",
+  "width": 1437,
+  "height": 1078,
+  "original": "BC021 - official art.jpg"
+ },
+ "BL-009": {
+  "file": "cards/BL-009_toshiro-hitsugaya-daiguren-hyorinmaru.webp",
+  "character": "Toshiro Hitsugaya",
+  "form": "Daiguren Hyorinmaru",
+  "official": true,
+  "source": "Official Art",
+  "width": 386,
+  "height": 290,
+  "original": "BL009 - official art.jpg"
+ },
+ "DS-023": {
+  "file": "cards/DS-023_zenitsu-agatsuma-mount-natagumo.webp",
+  "character": "Zenitsu Agatsuma",
+  "form": "Mount Natagumo",
+  "official": true,
+  "source": "Official Art",
+  "width": 567,
+  "height": 425,
+  "original": "DS023 - official art.jpg"
+ },
+ "DS-028": {
+  "file": "cards/DS-028_mitsuri-kanroji-unmarked.webp",
+  "character": "Mitsuri Kanroji",
+  "form": "Unmarked",
+  "official": true,
+  "source": "Official Art",
+  "width": 900,
+  "height": 675,
+  "original": "DS028 - official art.jpg"
+ },
+ "FF-026": {
+  "file": "cards/FF-026_shinra-kusakabe-adolla-grace.webp",
+  "character": "Shinra Kusakabe",
+  "form": "Adolla Grace",
+  "official": true,
+  "source": "Official Art",
+  "width": 552,
+  "height": 414,
+  "original": "FF026 - official art.jpg"
+ },
+ "FT-025": {
+  "file": "cards/FT-025_natsu-dragneel-lightning-flame.webp",
+  "character": "Natsu Dragneel",
+  "form": "Lightning Flame",
+  "official": false,
+  "source": "Katsukii",
+  "artist": "Katsukii",
+  "width": 728,
+  "height": 546,
+  "original": "FT025 - Katsukii.jpg"
+ },
+ "HXH-001": {
+  "file": "cards/HXH-001_gon-freecss-greed-island.webp",
+  "character": "Gon Freecss",
+  "form": "Greed Island",
+  "official": true,
+  "source": "Official Art",
+  "width": 527,
+  "height": 395,
+  "original": "HXH001 - official art.jpg"
+ },
+ "MHA-002": {
+  "file": "cards/MHA-002_izuku-midoriya-dark-hero.webp",
+  "character": "Izuku Midoriya",
+  "form": "Dark Hero",
+  "official": true,
+  "source": "Official Art",
+  "width": 447,
+  "height": 335,
+  "original": "MHA002 - official art.jpg"
+ },
+ "OP-002": {
+  "file": "cards/OP-002_monkey-d-luffy-gear-3.webp",
+  "character": "Monkey D. Luffy",
+  "form": "Gear 3",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "OP002 - official art.jpg"
+ },
+ "AOT-025": {
+  "file": "cards/AOT-025_eren-yeager-attack-titan.webp",
+  "character": "Eren Yeager",
+  "form": "Attack Titan",
+  "official": true,
+  "source": "Official Art",
+  "width": 451,
+  "height": 338,
+  "original": "replace - eren yeager (base) - official art.jpg"
+ },
+ "0069": {
+  "file": "cards/0069_gon-freecss-chimera-ant.webp",
+  "character": "Gon Freecss",
+  "form": "Chimera Ant",
+  "official": true,
+  "source": "Official Art",
+  "width": 512,
+  "height": 384,
+  "original": "replace - gon chimera ant - official art.jpg"
+ },
+ "MHA-001": {
+  "file": "cards/MHA-001_izuku-midoriya-full-cowl-5.webp",
+  "character": "Izuku Midoriya",
+  "form": "Full Cowl 5%",
+  "official": true,
+  "source": "Official Art",
+  "width": 402,
+  "height": 302,
+  "original": "replace - izuku full cowl 5 - official art.jpg"
+ },
+ "SDS-024": {
+  "file": "cards/SDS-024_king-partial-wings.webp",
+  "character": "King",
+  "form": "Partial Wings",
+  "official": true,
+  "source": "Official Art",
+  "width": 810,
+  "height": 608,
+  "original": "replace - king partial wings - official art.jpg"
+ },
+ "0025": {
+  "file": "cards/0025_monkey-d-luffy-gear-4-boundman.webp",
+  "character": "Monkey D. Luffy",
+  "form": "Gear 4 Boundman",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "replace - luffy boundman - official art.jpg"
+ },
+ "OP-003": {
+  "file": "cards/OP-003_monkey-d-luffy-gear-4-snakeman.webp",
+  "character": "Monkey D. Luffy",
+  "form": "Gear 4 Snakeman",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "replace - luffy snakeman - official art.jpg"
+ },
+ "JJK-006": {
+  "file": "cards/JJK-006_maki-zenin-pre-awakening.webp",
+  "character": "Maki Zenin",
+  "form": "Pre-Awakening",
+  "official": true,
+  "source": "Official Art",
+  "width": 768,
+  "height": 576,
+  "original": "replace - maki zenin pre awakening - official art.png"
+ },
+ "0917": {
+  "file": "cards/0917_mitsuri-kanroji-marked.webp",
+  "character": "Mitsuri Kanroji",
+  "form": "Marked",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "replace - mitsuri marked - official art.jpg"
+ },
+ "0145": {
+  "file": "cards/0145_natsu-dragneel-alvarez.webp",
+  "character": "Natsu Dragneel",
+  "form": "Alvarez",
+  "official": true,
+  "source": "Official Art",
+  "width": 407,
+  "height": 305,
+  "original": "replace - natsu demon king - official art.jpg"
+ },
+ "FF-025": {
+  "file": "cards/FF-025_shinra-kusakabe-company-8.webp",
+  "character": "Shinra Kusakabe",
+  "form": "Company 8",
+  "official": true,
+  "source": "Official Art",
+  "width": 720,
+  "height": 540,
+  "original": "replace - shinra company 8 - official art.jpg"
+ },
+ "MHA-004": {
+  "file": "cards/MHA-004_shoto-todoroki-sports-festival.webp",
+  "character": "Shoto Todoroki",
+  "form": "Sports Festival",
+  "official": true,
+  "source": "Official Art",
+  "width": 1000,
+  "height": 750,
+  "original": "replace - shoto todoroki sports festival - official art.jpg"
+ },
+ "BC-022": {
+  "file": "cards/BC-022_yuno-grinberryall-spirit-of-zephyr.webp",
+  "character": "Yuno Grinberryall",
+  "form": "Spirit of Zephyr",
+  "official": true,
+  "source": "Official Art",
+  "width": 1277,
+  "height": 958,
+  "original": "replace - yuno spirit of zephyr - official art.jpg"
+ },
+ "0911": {
+  "file": "cards/0911_zenitsu-agatsuma-infinity-castle.webp",
+  "character": "Zenitsu Agatsuma",
+  "form": "Infinity Castle",
+  "official": true,
+  "source": "Official Art",
+  "width": 194,
+  "height": 146,
+  "original": "replace - zenitsu agatsuma infinity castle - official art.jpg"
  }
 }
