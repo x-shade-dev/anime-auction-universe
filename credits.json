@@ -1,4 +1,104 @@
 {
+ "1037": {
+  "file": "cards/1037_hachirotaro-serpent-form.webp",
+  "character": "Hachirotaro",
+  "form": "Serpent Form",
+  "official": true,
+  "source": "Official Art",
+  "width": 1080,
+  "height": 810,
+  "original": "17 - hachirotaro - official art.jpg"
+ },
+ "1078": {
+  "file": "cards/1078_vampire-brides-single-canonical-peak.webp",
+  "character": "Vampire Brides",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1024,
+  "height": 768,
+  "original": "38 - vampire brides - official art.png"
+ },
+ "1116": {
+  "file": "cards/1116_daiba-single-canonical-peak.webp",
+  "character": "Daiba",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 359,
+  "height": 270,
+  "original": "15 - daiba - official art.jpg"
+ },
+ "1125": {
+  "file": "cards/1125_r-single-canonical-peak.webp",
+  "character": "R",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 315,
+  "height": 236,
+  "original": "10 - r - official art.jpg"
+ },
+ "1126": {
+  "file": "cards/1126_s-single-canonical-peak.webp",
+  "character": "S",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 736,
+  "height": 552,
+  "original": "11 - s - official art.jpg"
+ },
+ "1127": {
+  "file": "cards/1127_o-single-canonical-peak.webp",
+  "character": "O",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "9 - o - official art.jpg"
+ },
+ "1128": {
+  "file": "cards/1128_bongchim-nah-single-canonical-peak.webp",
+  "character": "Bongchim Nah",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 458,
+  "height": 344,
+  "original": "7 - bongchim na - official art.jpg"
+ },
+ "1163": {
+  "file": "cards/1163_lilith-single-canonical-peak.webp",
+  "character": "Lilith",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 900,
+  "height": 675,
+  "original": "25 - lilith - official art.jpg"
+ },
+ "1164": {
+  "file": "cards/1164_adam-single-canonical-peak.webp",
+  "character": "Adam",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1424,
+  "height": 1068,
+  "original": "21 - adam - official art.png"
+ },
+ "1179": {
+  "file": "cards/1179_ymir-single-canonical-peak.webp",
+  "character": "Ymir",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 960,
+  "height": 720,
+  "original": "66 - ymir - official art.jpg"
+ },
  "1221": {
   "file": "cards/1221_toji-fushiguro-peak.webp",
   "character": "Toji Fushiguro",
@@ -1643,5 +1743,778 @@
   "width": 440,
   "height": 330,
   "original": "Sung Suho - Monarch of Transcendance - Solo Leveling - Official Art.jpg"
+ },
+ "DB-122": {
+  "file": "cards/DB-122_spopovich-babidi-empowered.webp",
+  "character": "Spopovich",
+  "form": "Babidi empowered",
+  "official": true,
+  "source": "Official Art",
+  "width": 708,
+  "height": 531,
+  "original": "1 - spopovich - official art.webp"
+ },
+ "OPM-011": {
+  "file": "cards/OPM-011_sage-centipede-manga-giant-centipede-peak.webp",
+  "character": "Sage Centipede",
+  "form": "Manga giant-centipede peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1085,
+  "height": 814,
+  "original": "2 - sage centipede - official art.jpg"
+ },
+ "TNS-014": {
+  "file": "cards/TNS-014_adalmann-immortal-king.webp",
+  "character": "Adalmann",
+  "form": "Immortal King",
+  "official": true,
+  "source": "Official Art",
+  "width": 600,
+  "height": 450,
+  "original": "3 - adalmann - official art.jpg"
+ },
+ "TNS-023": {
+  "file": "cards/TNS-023_albert-death-paladin.webp",
+  "character": "Albert",
+  "form": "Death Paladin",
+  "official": true,
+  "source": "Official Art",
+  "width": 480,
+  "height": 360,
+  "original": "4- albert - official art.jpg"
+ },
+ "TNS-030": {
+  "file": "cards/TNS-030_zalario-original-angel-angel-army-combat-peak.webp",
+  "character": "Zalario",
+  "form": "Original Angel / angel-army combat peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 374,
+  "height": 281,
+  "original": "5 - zalario - official art.jpg"
+ },
+ "TNS-029": {
+  "file": "cards/TNS-029_zelanus-insectar-king.webp",
+  "character": "Zelanus",
+  "form": "Insectar King",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "6 - zelanus - official art.jpg"
+ },
+ "0509": {
+  "file": "cards/0509_michael-god-peak.webp",
+  "character": "Michael",
+  "form": "God peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 700,
+  "height": 525,
+  "original": "8 - michael - official art.jpg"
+ },
+ "0512": {
+  "file": "cards/0512_sujin-lee-peak.webp",
+  "character": "Sujin Lee",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 348,
+  "height": 261,
+  "original": "12 - sujin lee - official art.jpg"
+ },
+ "0510": {
+  "file": "cards/0510_uriel-god-peak.webp",
+  "character": "Uriel",
+  "form": "God peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "13 - uriel - official art.jpg"
+ },
+ "0507": {
+  "file": "cards/0507_zeus-god-peak.webp",
+  "character": "Zeus",
+  "form": "God peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 316,
+  "height": 237,
+  "original": "14 - zeus - official art.jpg"
+ },
+ "BEX-012": {
+  "file": "cards/BEX-012_egyn-manifested.webp",
+  "character": "Egyn",
+  "form": "Manifested",
+  "official": true,
+  "source": "Official Art",
+  "width": 360,
+  "height": 270,
+  "original": "16 - egyn - official art.jpg"
+ },
+ "0706": {
+  "file": "cards/0706_argosax-peak.webp",
+  "character": "Argosax",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1436,
+  "height": 1077,
+  "original": "18 - argosax - official art.jpg"
+ },
+ "0710": {
+  "file": "cards/0710_lucia-devil-trigger.webp",
+  "character": "Lucia",
+  "form": "Devil Trigger",
+  "official": true,
+  "source": "Official Art",
+  "width": 1084,
+  "height": 813,
+  "original": "19 - lucia - official art.jpg"
+ },
+ "0705": {
+  "file": "cards/0705_mundus-peak.webp",
+  "character": "Mundus",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 747,
+  "height": 560,
+  "original": "20 - mundus - official art.jpg"
+ },
+ "0594": {
+  "file": "cards/0594_arael-fifteenth-angel.webp",
+  "character": "Arael",
+  "form": "Fifteenth Angel",
+  "official": true,
+  "source": "Official Art",
+  "width": 604,
+  "height": 453,
+  "original": "22 - arael - official art.jpg"
+ },
+ "0596": {
+  "file": "cards/0596_armisael-sixteenth-angel.webp",
+  "character": "Armisael",
+  "form": "Sixteenth Angel",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "23 - armisael - official art.jpg"
+ },
+ "0595": {
+  "file": "cards/0595_bardiel-eva-03.webp",
+  "character": "Bardiel",
+  "form": "Eva-03",
+  "official": true,
+  "source": "Official Art",
+  "width": 638,
+  "height": 480,
+  "original": "24 - bardiel - official art.jpg"
+ },
+ "0593": {
+  "file": "cards/0593_ramiel-fifth-angel.webp",
+  "character": "Ramiel",
+  "form": "Fifth Angel",
+  "official": true,
+  "source": "Official Art",
+  "width": 960,
+  "height": 720,
+  "original": "26 - ramiel - official art.jpg"
+ },
+ "0598": {
+  "file": "cards/0598_shamshel-fourth-angel.webp",
+  "character": "Shamshel",
+  "form": "Fourth Angel",
+  "official": true,
+  "source": "Official Art",
+  "width": 512,
+  "height": 384,
+  "original": "27 - shamshel - official art.jpg"
+ },
+ "0592": {
+  "file": "cards/0592_zeruel-fourteenth-angel.webp",
+  "character": "Zeruel",
+  "form": "Fourteenth Angel",
+  "official": true,
+  "source": "Official Art",
+  "width": 260,
+  "height": 195,
+  "original": "28 - zeruel - official art.jpg"
+ },
+ "FT-003": {
+  "file": "cards/FT-003_aldoron-wood-dragon-god.webp",
+  "character": "Aldoron",
+  "form": "Wood Dragon God",
+  "official": true,
+  "source": "Official Art",
+  "width": 631,
+  "height": 473,
+  "original": "29 - aldoron - official art.jpg"
+ },
+ "FT-006": {
+  "file": "cards/FT-006_dogramag-earth-dragon-god.webp",
+  "character": "Dogramag",
+  "form": "Earth Dragon God",
+  "official": false,
+  "source": "JairLC",
+  "artist": "JairLC",
+  "width": 707,
+  "height": 530,
+  "original": "30 - dogramag - JairLC.jpg"
+ },
+ "FT-012": {
+  "file": "cards/FT-012_haku-dragon-slayer.webp",
+  "character": "Haku",
+  "form": "Dragon Slayer",
+  "official": false,
+  "source": "Mudae",
+  "artist": null,
+  "width": 225,
+  "height": 169,
+  "original": "31 - haku - Mudae.jpg"
+ },
+ "FT-014": {
+  "file": "cards/FT-014_kirin-dragon-slayer.webp",
+  "character": "Kirin",
+  "form": "Dragon Slayer",
+  "official": true,
+  "source": "Official Art",
+  "width": 400,
+  "height": 300,
+  "original": "32 - kirin - official art.jpg"
+ },
+ "FT-013": {
+  "file": "cards/FT-013_misaki-diabolos-blue-dimension.webp",
+  "character": "Misaki",
+  "form": "Diabolos / Blue Dimension",
+  "official": true,
+  "source": "Official Art",
+  "width": 360,
+  "height": 270,
+  "original": "33 - misaki - official art.jpg"
+ },
+ "FT-011": {
+  "file": "cards/FT-011_nebaru-dragon-slayer.webp",
+  "character": "Nebaru",
+  "form": "Dragon Slayer",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "34 - nebaru - official art.jpg"
+ },
+ "FF-024": {
+  "file": "cards/FF-024_tempe-speaking-infernal.webp",
+  "character": "Tempe",
+  "form": "Speaking Infernal",
+  "official": true,
+  "source": "Official Art",
+  "width": 737,
+  "height": 553,
+  "original": "35 - tempe - official art.jpg"
+ },
+ "NAR-038": {
+  "file": "cards/NAR-038_jura-divine-tree.webp",
+  "character": "Jura",
+  "form": "Divine Tree",
+  "official": true,
+  "source": "Official Art",
+  "width": 259,
+  "height": 194,
+  "original": "36 - jura - official art.jpg"
+ },
+ "0389": {
+  "file": "cards/0389_platinum-dragon-lord-remote-armor.webp",
+  "character": "Platinum Dragon Lord",
+  "form": "Remote Armor",
+  "official": true,
+  "source": "Official Art",
+  "width": 1024,
+  "height": 768,
+  "original": "37 - platinum dragon lord - official art.jpg"
+ },
+ "SDS-019": {
+  "file": "cards/SDS-019_worreldane-white-knight-chaos-magic.webp",
+  "character": "Worreldane",
+  "form": "White Knight / Chaos magic",
+  "official": true,
+  "source": "Official Art",
+  "width": 600,
+  "height": 450,
+  "original": "39 - worreldane - official art.jpg"
+ },
+ "0439": {
+  "file": "cards/0439_takt-alsaholn-faubrey-multiple-weapons.webp",
+  "character": "Takt Alsaholn Faubrey",
+  "form": "Multiple weapons",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 188,
+  "original": "40 - tact alsaholn faubrey - official art.jpg"
+ },
+ "SLR-005": {
+  "file": "cards/SLR-005_ammut-monarch-of-trials.webp",
+  "character": "Ammut",
+  "form": "Monarch of Trials",
+  "official": true,
+  "source": "Official Art",
+  "width": 1163,
+  "height": 872,
+  "original": "41 - ammut - official art.jpg"
+ },
+ "SLR-006": {
+  "file": "cards/SLR-006_arsha-monarch-of-the-void.webp",
+  "character": "Arsha",
+  "form": "Monarch of the Void",
+  "official": true,
+  "source": "Official Art",
+  "width": 250,
+  "height": 187,
+  "original": "46 - arsha - official art.jpg"
+ },
+ "SL-015": {
+  "file": "cards/SL-015_cerberus-demon-castle-gatekeeper.webp",
+  "character": "Cerberus",
+  "form": "Demon Castle gatekeeper",
+  "official": true,
+  "source": "Official Art",
+  "width": 304,
+  "height": 228,
+  "original": "47 - cerberus - official art.jpg"
+ },
+ "SLR-003": {
+  "file": "cards/SLR-003_gray-monarch-of-the-hunt.webp",
+  "character": "Gray",
+  "form": "Monarch of the Hunt",
+  "official": true,
+  "source": "Official Art",
+  "width": 681,
+  "height": 511,
+  "original": "48 - gray - official art.jpg"
+ },
+ "SL-028": {
+  "file": "cards/SL-028_metus-demon-castle-necromancer-boss.webp",
+  "character": "Metus",
+  "form": "Demon Castle necromancer boss",
+  "official": true,
+  "source": "Official Art",
+  "width": 719,
+  "height": 539,
+  "original": "52 - metus - official art.jpg"
+ },
+ "SLR-004": {
+  "file": "cards/SLR-004_sirka-monarch-of-nightmares.webp",
+  "character": "Sirka",
+  "form": "Monarch of Nightmares",
+  "official": true,
+  "source": "Official Art",
+  "width": 916,
+  "height": 687,
+  "original": "55 - sirka - official art.jpg"
+ },
+ "SL-012": {
+  "file": "cards/SL-012_tarnak-iron-body-monarch.webp",
+  "character": "Tarnak",
+  "form": "Iron Body Monarch",
+  "official": true,
+  "source": "Official Art",
+  "width": 900,
+  "height": 675,
+  "original": "56 - tarnak - official art.jpg"
+ },
+ "0614": {
+  "file": "cards/0614_razlo-tri-punisher.webp",
+  "character": "Razlo",
+  "form": "Tri-Punisher",
+  "official": true,
+  "source": "Official Art",
+  "width": 360,
+  "height": 270,
+  "original": "59 - razlo - official art.jpg"
+ },
+ "0319": {
+  "file": "cards/0319_ashuron-peak.webp",
+  "character": "Ashuron",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 961,
+  "height": 721,
+  "original": "60 - ashuron - official art.jpg"
+ },
+ "ZB-008": {
+  "file": "cards/ZB-008_pamoon-star-projectile-mamodo-millennium-arc.webp",
+  "character": "Pamoon",
+  "form": "Star-projectile Mamodo, Millennium arc",
+  "official": true,
+  "source": "Official Art",
+  "width": 713,
+  "height": 535,
+  "original": "61 - pamoon - official art.jpg"
+ },
+ "0691": {
+  "file": "cards/0691_the-reaper-peak.webp",
+  "character": "The Reaper",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "62 - the reaper - official art.jpg"
+ },
+ "0260": {
+  "file": "cards/0260_fu-latest.webp",
+  "character": "Fu",
+  "form": "Latest",
+  "official": true,
+  "source": "Official Art",
+  "width": 1344,
+  "height": 1008,
+  "original": "63 - fu - official art.jpg"
+ },
+ "IY-005": {
+  "file": "cards/IY-005_kageromaru-bladed-parasite-demon-naraku-incarnation-peak.webp",
+  "character": "Kageromaru",
+  "form": "Bladed parasite demon, Naraku incarnation peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 359,
+  "height": 269,
+  "original": "64 - kageromaru - official art.jpg"
+ },
+ "SAO-010": {
+  "file": "cards/SAO-010_d-i-l-dark-territory-sorceress-guild-chief-peak.webp",
+  "character": "D.I.L.",
+  "form": "Dark Territory sorceress guild chief peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 532,
+  "height": 399,
+  "original": "65 - D.I.L. - official art.jpg"
+ },
+ "DB-128": {
+  "file": "cards/DB-128_goku-kaio-ken.webp",
+  "character": "Goku",
+  "form": "Kaio-ken",
+  "official": false,
+  "source": "JimIsHereXD",
+  "artist": "JimIsHereXD",
+  "width": 1600,
+  "height": 1200,
+  "original": "67 - goku kaio ken - JimIsHereXD.jpg"
+ },
+ "DB-129": {
+  "file": "cards/DB-129_goku-super-saiyan-4.webp",
+  "character": "Goku",
+  "form": "Super Saiyan 4",
+  "official": true,
+  "source": "Official Art",
+  "width": 1200,
+  "height": 900,
+  "original": "68 - goku ssj4 - official art.jpg"
+ },
+ "TNS-904": {
+  "file": "cards/TNS-904_jahil-jahil-possession.webp",
+  "character": "Jahil",
+  "form": "Jahil Possession",
+  "official": true,
+  "source": "Official Art",
+  "width": 1000,
+  "height": 750,
+  "original": "69 - jahil - official art.jpg"
+ },
+ "DB-130": {
+  "file": "cards/DB-130_vegeta-great-ape.webp",
+  "character": "Vegeta",
+  "form": "Great Ape",
+  "official": true,
+  "source": "Official Art",
+  "width": 505,
+  "height": 378,
+  "original": "70 - vegeta great ape - official art.jpg"
+ },
+ "DB-131": {
+  "file": "cards/DB-131_vegeta-super-vegeta.webp",
+  "character": "Vegeta",
+  "form": "Super Vegeta",
+  "official": true,
+  "source": "Official Art",
+  "width": 998,
+  "height": 749,
+  "original": "71 - vegeta super vegeta - official art.jpg"
+ },
+ "0160": {
+  "file": "cards/0160_lucy-heartfilia-star-dress-mix.webp",
+  "character": "Lucy Heartfilia",
+  "form": "Star Dress Mix",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "72 - lucy star dress mix - official art.jpg"
+ },
+ "FT-027": {
+  "file": "cards/FT-027_lucy-heartfilia-star-dress.webp",
+  "character": "Lucy Heartfilia",
+  "form": "Star Dress",
+  "official": true,
+  "source": "Official Art",
+  "width": 1200,
+  "height": 900,
+  "original": "73 - lucy star dress - official art.jpg"
+ },
+ "0187": {
+  "file": "cards/0187_enrico-pucci-made-in-heaven.webp",
+  "character": "Enrico Pucci",
+  "form": "Made in Heaven",
+  "official": true,
+  "source": "Official Art",
+  "width": 436,
+  "height": 327,
+  "original": "74 - enrico made in heaven - official art.jpg"
+ },
+ "JOJO-026": {
+  "file": "cards/JOJO-026_enrico-pucci-whitesnake.webp",
+  "character": "Enrico Pucci",
+  "form": "Whitesnake",
+  "official": true,
+  "source": "Official Art",
+  "width": 500,
+  "height": 375,
+  "original": "75 - enrico whitesnake - official art.jpg"
+ },
+ "JOJO-027": {
+  "file": "cards/JOJO-027_enrico-pucci-c-moon.webp",
+  "character": "Enrico Pucci",
+  "form": "C-Moon",
+  "official": true,
+  "source": "Official Art",
+  "width": 637,
+  "height": 478,
+  "original": "76 - enrico c moon - official art.jpg"
+ },
+ "0195": {
+  "file": "cards/0195_gyro-zeppeli-ball-breaker.webp",
+  "character": "Gyro Zeppeli",
+  "form": "Ball Breaker",
+  "official": true,
+  "source": "Official Art",
+  "width": 415,
+  "height": 311,
+  "original": "77 - gyro ball breaker - official art.jpg"
+ },
+ "JOJO-025": {
+  "file": "cards/JOJO-025_gyro-zeppeli-pre-ball-breaker.webp",
+  "character": "Gyro Zeppeli",
+  "form": "Pre-Ball Breaker",
+  "official": true,
+  "source": "Official Art",
+  "width": 480,
+  "height": 360,
+  "original": "78 - gyro pre ball breaker - official art.jpg"
+ },
+ "JOJO-023": {
+  "file": "cards/JOJO-023_johnny-joestar-tusk-act-2.webp",
+  "character": "Johnny Joestar",
+  "form": "Tusk Act 2",
+  "official": true,
+  "source": "Official Art",
+  "width": 242,
+  "height": 182,
+  "original": "79 - johnny tusk act 2 - official art.jpg"
+ },
+ "JOJO-024": {
+  "file": "cards/JOJO-024_johnny-joestar-tusk-act-3.webp",
+  "character": "Johnny Joestar",
+  "form": "Tusk Act 3",
+  "official": true,
+  "source": "Official Art",
+  "width": 484,
+  "height": 363,
+  "original": "80 - johnny tusk act 3 - official art.jpg"
+ },
+ "0189": {
+  "file": "cards/0189_jotaro-kujo-stardust-finale.webp",
+  "character": "Jotaro Kujo",
+  "form": "Stardust Finale",
+  "official": true,
+  "source": "Official Art",
+  "width": 582,
+  "height": 437,
+  "original": "81 - jotaro stardust finale - official art.jpg"
+ },
+ "JOJO-021": {
+  "file": "cards/JOJO-021_jotaro-kujo-early-stardust.webp",
+  "character": "Jotaro Kujo",
+  "form": "Early Stardust",
+  "official": true,
+  "source": "Official Art",
+  "width": 960,
+  "height": 720,
+  "original": "82 - jotaro - early stardust - official art.jpg"
+ },
+ "NAR-002": {
+  "file": "cards/NAR-002_naruto-uzumaki-kurama-chakra-mode.webp",
+  "character": "Naruto Uzumaki",
+  "form": "Kurama Chakra Mode",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "83 - naruto kurama chakra mode - official art.jpg"
+ },
+ "NAR-003": {
+  "file": "cards/NAR-003_naruto-uzumaki-kurama-link-mode.webp",
+  "character": "Naruto Uzumaki",
+  "form": "Kurama Link Mode",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "84 - naruto kurama link mode - official art.jpg"
+ },
+ "SL-017": {
+  "file": "cards/SL-017_esil-radiru-demon-castle.webp",
+  "character": "Esil Radiru",
+  "form": "Demon Castle",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "85 - esil demon castle - official art.jpg"
+ },
+ "SLR-002": {
+  "file": "cards/SLR-002_esil-radiru-gluttony-monarch.webp",
+  "character": "Esil Radiru",
+  "form": "Gluttony Monarch",
+  "official": true,
+  "source": "Official Art",
+  "width": 665,
+  "height": 499,
+  "original": "86 - esil monarch - official art.png"
+ },
+ "SL-029": {
+  "file": "cards/SL-029_sung-jinwoo-post-job-change.webp",
+  "character": "Sung Jinwoo",
+  "form": "Post-Job Change",
+  "official": true,
+  "source": "Official Art",
+  "width": 720,
+  "height": 540,
+  "original": "87 - sung post job change - official art.jpg"
+ },
+ "SL-030": {
+  "file": "cards/SL-030_sung-jinwoo-pre-monarch.webp",
+  "character": "Sung Jinwoo",
+  "form": "Pre-Monarch",
+  "official": true,
+  "source": "Official Art",
+  "width": 720,
+  "height": 540,
+  "original": "88 - sung pre monarch - official art.jpg"
+ },
+ "0086": {
+  "file": "cards/0086_thomas-andre-pre-ragnarok.webp",
+  "character": "Thomas Andre",
+  "form": "Pre-Ragnarok",
+  "official": true,
+  "source": "Official Art",
+  "width": 1078,
+  "height": 809,
+  "original": "89 - thomas pre ragnarok - official art.jpg"
+ },
+ "SLR-007": {
+  "file": "cards/SLR-007_thomas-andre-conquest-monarch.webp",
+  "character": "Thomas Andre",
+  "form": "Conquest Monarch",
+  "official": true,
+  "source": "Official Art",
+  "width": 736,
+  "height": 552,
+  "original": "90 - thomas conquest monarch - official art.jpg"
+ },
+ "0916": {
+  "file": "cards/0916_muichiro-tokito-marked.webp",
+  "character": "Muichiro Tokito",
+  "form": "Marked",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "91 - muichiro marked - official art.jpg"
+ },
+ "DS-027": {
+  "file": "cards/DS-027_muichiro-tokito-unmarked.webp",
+  "character": "Muichiro Tokito",
+  "form": "Unmarked",
+  "official": true,
+  "source": "Official Art",
+  "width": 480,
+  "height": 360,
+  "original": "92 - muichiro unmarked - official art.jpg"
+ },
+ "0104": {
+  "file": "cards/0104_tanjiro-kamado-marked.webp",
+  "character": "Tanjiro Kamado",
+  "form": "Marked",
+  "official": true,
+  "source": "Official Art",
+  "width": 1080,
+  "height": 810,
+  "original": "93 - tanjiro marked - official art.png"
+ },
+ "DS-021": {
+  "file": "cards/DS-021_tanjiro-kamado-final-selection.webp",
+  "character": "Tanjiro Kamado",
+  "form": "Final Selection",
+  "official": true,
+  "source": "Official Art",
+  "width": 552,
+  "height": 414,
+  "original": "94 - tanjiro final selection - official art.jpg"
+ },
+ "DS-022": {
+  "file": "cards/DS-022_tanjiro-kamado-entertainment-district.webp",
+  "character": "Tanjiro Kamado",
+  "form": "Entertainment District",
+  "official": true,
+  "source": "Official Art",
+  "width": 720,
+  "height": 540,
+  "original": "95 - tanjiro entertainment district - official art.jpg"
+ },
+ "0067": {
+  "file": "cards/0067_killua-zoldyck-godspeed.webp",
+  "character": "Killua Zoldyck",
+  "form": "Godspeed",
+  "official": true,
+  "source": "Official Art",
+  "width": 1200,
+  "height": 900,
+  "original": "96 - killua godspeed - official art.jpg"
+ },
+ "HXH-002": {
+  "file": "cards/HXH-002_killua-zoldyck-pre-godspeed.webp",
+  "character": "Killua Zoldyck",
+  "form": "Pre-Godspeed",
+  "official": true,
+  "source": "Official Art",
+  "width": 440,
+  "height": 330,
+  "original": "97 - killua pre godspeed - official art.jpg"
+ },
+ "0006": {
+  "file": "cards/0006_naruto-uzumaki-six-paths-sage-mode.webp",
+  "character": "Naruto Uzumaki",
+  "form": "Six Paths Sage Mode",
+  "official": true,
+  "source": "Official Art",
+  "width": 639,
+  "height": 479,
+  "original": "replacement - naruto six paths sage mode - official art.jpg"
  }
 }
