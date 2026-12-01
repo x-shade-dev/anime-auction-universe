@@ -99,6 +99,16 @@
   "height": 720,
   "original": "66 - ymir - official art.jpg"
  },
+ "1204": {
+  "file": "cards/1204_momoshiki-otsutsuki-fused.webp",
+  "character": "Momoshiki Otsutsuki",
+  "form": "Fused",
+  "official": true,
+  "source": "Official Art",
+  "width": 451,
+  "height": 338,
+  "original": "momoshiki fused - naruto - official art.jpg"
+ },
  "1221": {
   "file": "cards/1221_toji-fushiguro-peak.webp",
   "character": "Toji Fushiguro",
@@ -2817,5 +2827,375 @@
   "width": 960,
   "height": 720,
   "original": "TNS025 - official art.jpg"
+ },
+ "0148": {
+  "file": "cards/0148_august-peak.webp",
+  "character": "August",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 513,
+  "height": 385,
+  "original": "august - fairy tail - official art.jpg"
+ },
+ "0092": {
+  "file": "cards/0092_katsuki-bakugo-final-war.webp",
+  "character": "Katsuki Bakugo",
+  "form": "Final war",
+  "official": true,
+  "source": "Official Art",
+  "width": 768,
+  "height": 576,
+  "original": "bakugo final war - mha - official art.jpg"
+ },
+ "0169": {
+  "file": "cards/0169_ban-post-purgatory.webp",
+  "character": "Ban",
+  "form": "Post-Purgatory",
+  "official": true,
+  "source": "Official Art",
+  "width": 263,
+  "height": 197,
+  "original": "ban - seven deadly sins - official art.jpg"
+ },
+ "0082": {
+  "file": "cards/0082_bellion-grand-marshal.webp",
+  "character": "Bellion",
+  "form": "Grand Marshal",
+  "official": true,
+  "source": "Official Art",
+  "width": 335,
+  "height": 251,
+  "original": "bellion - solo leveling - official art.jpg"
+ },
+ "0120": {
+  "file": "cards/0120_benimaru-shinmon-peak.webp",
+  "character": "Benimaru Shinmon",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1034,
+  "height": 776,
+  "original": "benimaru - fire force - official art.jpg"
+ },
+ "0736": {
+  "file": "cards/0736_berserker-heracles-mad-enhancement.webp",
+  "character": "Berserker / Heracles",
+  "form": "Mad Enhancement",
+  "official": true,
+  "source": "Official Art",
+  "width": 1200,
+  "height": 900,
+  "original": "berserker - fate stay - official art.jpg"
+ },
+ "0083": {
+  "file": "cards/0083_beru-marshal.webp",
+  "character": "Beru",
+  "form": "Marshal",
+  "official": true,
+  "source": "Official Art",
+  "width": 1096,
+  "height": 822,
+  "original": "beru - solo leveling - official art.jpg"
+ },
+ "0539": {
+  "file": "cards/0539_black-sperm-platinum-sperm.webp",
+  "character": "Black Sperm",
+  "form": "Platinum Sperm",
+  "official": true,
+  "source": "Official Art",
+  "width": 1200,
+  "height": 900,
+  "original": "black sperm - one punch - official art.jpg"
+ },
+ "0130": {
+  "file": "cards/0130_black-star-endgame-peak.webp",
+  "character": "Black Star",
+  "form": "Endgame peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 728,
+  "height": 546,
+  "original": "black star - soul eater - official art.png"
+ },
+ "0527": {
+  "file": "cards/0527_blast-peak-shown.webp",
+  "character": "Blast",
+  "form": "Peak shown",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "blast - one punch - official art.jpg"
+ },
+ "0317": {
+  "file": "cards/0317_brago-endgame.webp",
+  "character": "Brago",
+  "form": "Endgame",
+  "official": true,
+  "source": "Official Art",
+  "width": 924,
+  "height": 693,
+  "original": "brago - zatch bell - official art.png"
+ },
+ "0973": {
+  "file": "cards/0973_cath-palug-single-canonical-peak.webp",
+  "character": "Cath Palug",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1067,
+  "height": 800,
+  "original": "cath - seven deadly sins - official art.jpg"
+ },
+ "0774": {
+  "file": "cards/0774_code-limiters-removed.webp",
+  "character": "Code",
+  "form": "Limiters Removed",
+  "official": true,
+  "source": "Official Art",
+  "width": 1189,
+  "height": 892,
+  "original": "code - boruto - official art.jpg"
+ },
+ "0775": {
+  "file": "cards/0775_daemon-single-canonical-peak.webp",
+  "character": "Daemon",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 825,
+  "height": 619,
+  "original": "daemon - boruto - official art.jpg"
+ },
+ "0129": {
+  "file": "cards/0129_death-the-kid-three-lines-of-sanzu.webp",
+  "character": "Death the Kid",
+  "form": "Three Lines of Sanzu",
+  "official": true,
+  "source": "Official Art",
+  "width": 447,
+  "height": 335,
+  "original": "death the kid - soul eater - official art.jpg"
+ },
+ "0188": {
+  "file": "cards/0188_dio-brando-dio-the-world.webp",
+  "character": "Dio Brando / DIO",
+  "form": "The World",
+  "official": true,
+  "source": "Official Art",
+  "width": 340,
+  "height": 255,
+  "original": "dio - jjba - official art.jpg"
+ },
+ "0121": {
+  "file": "cards/0121_dragon-peak.webp",
+  "character": "Dragon",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 856,
+  "height": 642,
+  "original": "dragon - fire force - official art.jpg"
+ },
+ "0094": {
+  "file": "cards/0094_endeavor-peak.webp",
+  "character": "Endeavor",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 474,
+  "height": 355,
+  "original": "endeavor - mha - official art.jpg"
+ },
+ "SDS-025": {
+  "file": "cards/SDS-025_escanor-the-one.webp",
+  "character": "Escanor",
+  "form": "The One",
+  "official": true,
+  "source": "Official Art",
+  "width": 584,
+  "height": 438,
+  "original": "escanor one - seven deadly sins - official art.jpg"
+ },
+ "0171": {
+  "file": "cards/0171_escanor-the-one-ultimate.webp",
+  "character": "Escanor",
+  "form": "The One Ultimate",
+  "official": true,
+  "source": "Official Art",
+  "width": 960,
+  "height": 720,
+  "original": "escanor ultimate - seven deadly sins - official art.jpg"
+ },
+ "0136": {
+  "file": "cards/0136_excalibur-bankai.webp",
+  "character": "Excalibur",
+  "form": "Bankai",
+  "official": true,
+  "source": "Official Art",
+  "width": 1135,
+  "height": 851,
+  "original": "excalibur - soul eater - official art.jpg"
+ },
+ "0533": {
+  "file": "cards/0533_flashy-flash-peak.webp",
+  "character": "Flashy Flash",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 520,
+  "height": 390,
+  "original": "flashy flash - one punch - official art.jpg"
+ },
+ "0186": {
+  "file": "cards/0186_funny-valentine-love-train.webp",
+  "character": "Funny Valentine",
+  "form": "Love Train",
+  "official": true,
+  "source": "Official Art",
+  "width": 500,
+  "height": 375,
+  "original": "funny valentine - jjbr - official art.jpg"
+ },
+ "0031": {
+  "file": "cards/0031_gerard-valkyrie-miracle.webp",
+  "character": "Gerard Valkyrie",
+  "form": "Miracle",
+  "official": true,
+  "source": "Official Art",
+  "width": 1286,
+  "height": 965,
+  "original": "gerard valkyrie - bleach - official art.jpg"
+ },
+ "0909": {
+  "file": "cards/0909_gigantomachia-single-canonical-peak.webp",
+  "character": "Gigantomachia",
+  "form": "Single canonical peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 447,
+  "height": 335,
+  "original": "gigantomachia - mha - official art.jpg"
+ },
+ "0147": {
+  "file": "cards/0147_gildarts-clive-peak.webp",
+  "character": "Gildarts Clive",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1080,
+  "height": 810,
+  "original": "gildarts - fairy tail - official art.jpg"
+ },
+ "0320": {
+  "file": "cards/0320_gorm-final-arc.webp",
+  "character": "Gorm",
+  "form": "Final arc",
+  "official": true,
+  "source": "Official Art",
+  "width": 1382,
+  "height": 1037,
+  "original": "gorm - zatch bell - official art.jpg"
+ },
+ "NAR-039": {
+  "file": "cards/NAR-039_hidari-divine-tree.webp",
+  "character": "Hidari",
+  "form": "Divine Tree",
+  "official": true,
+  "source": "Official Art",
+  "width": 284,
+  "height": 213,
+  "original": "hidari - boruto - official art.jpg"
+ },
+ "0028": {
+  "file": "cards/0028_ichibe-hyosube-peak.webp",
+  "character": "Ichibe Hyosube",
+  "form": "Peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "ichibe - bleach - official art.png"
+ },
+ "FT-001": {
+  "file": "cards/FT-001_igneel-fire-dragon-king.webp",
+  "character": "Igneel",
+  "form": "Fire Dragon King",
+  "official": true,
+  "source": "Official Art",
+  "width": 520,
+  "height": 390,
+  "original": "igneel - fairy tail - official art.jpg"
+ },
+ "FT-004": {
+  "file": "cards/FT-004_ignia-fire-dragon-god.webp",
+  "character": "Ignia",
+  "form": "Fire Dragon God",
+  "official": true,
+  "source": "Official Art",
+  "width": 1440,
+  "height": 1080,
+  "original": "ignia - fairy tail - official art.jpg"
+ },
+ "0149": {
+  "file": "cards/0149_irene-belserion-dragon-form.webp",
+  "character": "Irene Belserion",
+  "form": "Dragon Form",
+  "official": true,
+  "source": "Official Art",
+  "width": 595,
+  "height": 446,
+  "original": "irene dragon form - fairy tail - official art.jpg"
+ },
+ "0190": {
+  "file": "cards/0190_josuke-higashikata-part-8-soft-wet.webp",
+  "character": "Josuke Higashikata (Part 8)",
+  "form": "Soft & Wet",
+  "official": true,
+  "source": "Official Art",
+  "width": 399,
+  "height": 299,
+  "original": "josuke soft and wet - jjbr - official art.jpg"
+ },
+ "0071": {
+  "file": "cards/0071_kaiju-no-9-absorption-era-peak.webp",
+  "character": "Kaiju No. 9",
+  "form": "Absorption-era peak",
+  "official": true,
+  "source": "Official Art",
+  "width": 383,
+  "height": 287,
+  "original": "kaiju no 9 - kaiju no 8 - official art.jpg"
+ },
+ "0004": {
+  "file": "cards/0004_madara-uchiha-ten-tails-jinchuriki.webp",
+  "character": "Madara Uchiha",
+  "form": "Ten-Tails Jinchuriki",
+  "official": true,
+  "source": "Official Art",
+  "width": 602,
+  "height": 452,
+  "original": "madara ten tails - naruto - official art.jpg"
+ },
+ "SDS-022": {
+  "file": "cards/SDS-022_meliodas-assault-mode.webp",
+  "character": "Meliodas",
+  "form": "Assault Mode",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "meliodas assault - 7ds - official art.jpg"
+ },
+ "SDS-021": {
+  "file": "cards/SDS-021_meliodas-demon-mark.webp",
+  "character": "Meliodas",
+  "form": "Demon Mark",
+  "official": true,
+  "source": "Official Art",
+  "width": 1600,
+  "height": 1200,
+  "original": "meliodas demon mark - 7ds - official art.jpg"
  }
 }
